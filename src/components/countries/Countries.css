@@ -1,0 +1,19 @@
+.countries{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+}
+/* .header{
+ text-align: center;
+
+} */
+
+.total-Country{
+    color: rgb(90, 87, 87);
+    font-weight: 700;
+}
+.list{
+    font-weight:600;
+    color: rgb(53, 43, 43);
+    
+}
